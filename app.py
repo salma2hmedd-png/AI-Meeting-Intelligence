@@ -119,6 +119,32 @@ div.stButton > button:hover {
     color: #71839B !important;
     opacity: 1 !important;
 }
+/* Dashboard Metrics - Strong Colors */
+
+div[data-testid="stMetric"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid #C5D8F2 !important;
+    border-radius: 14px !important;
+    padding: 18px !important;
+}
+
+div[data-testid="stMetric"] label,
+div[data-testid="stMetricLabel"],
+div[data-testid="stMetricLabel"] p {
+    color: #172B4D !important;
+    font-weight: 800 !important;
+    opacity: 1 !important;
+}
+
+div[data-testid="stMetricValue"],
+div[data-testid="stMetricValue"] div,
+div[data-testid="stMetricValue"] p {
+    color: #1456A0 !important;
+    font-size: 32px !important;
+    font-weight: 900 !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #1456A0 !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
